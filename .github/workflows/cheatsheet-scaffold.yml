@@ -1,0 +1,19 @@
+name: Cheat Sheet scaffold
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-scaffold:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Check scaffold
+        run: |
+          test -d cheatsheet
+          test -f cheatsheet/README.md
+          echo "Cheat sheet scaffold is present."

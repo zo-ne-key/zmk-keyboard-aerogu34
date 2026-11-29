@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# auto update test
 """Generate a simple Aerogu34 HTML keymap sheet."""
 
 import json, re, pathlib

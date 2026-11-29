@@ -2,6 +2,13 @@ name: Aerogu34 Cheat Sheet Generate
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "config/aerogu34.keymap"
+      - "config/aerogu34.json"
+      - "cheatsheet/generator.py"
 
 permissions:
   contents: write

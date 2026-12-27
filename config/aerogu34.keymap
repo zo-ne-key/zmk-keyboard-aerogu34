@@ -76,12 +76,12 @@
         };
 
         brace {
-            bindings = <&kp LS(N8)>;
+            bindings = <&kp LS(N9)>;
             key-positions = <33 28>;
         };
 
         brace1 {
-            bindings = <&kp RS(N9)>;
+            bindings = <&kp RS(N0)>;
             key-positions = <33 29>;
         };
 
